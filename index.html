@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Skyline Rush — Cloud9 Booth Mini Game</title>
+<meta name="description" content="Skyline Rush: a 60-second arcade mini game built for the Cloud9 booth. Pilot a sky courier through the city skyline, grab sky orbs, dodge storm clouds. Category 3 entry for the Cloud9 x JetBrains: Sky's The Limit Hackathon 2026.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="brand"><span class="logo">☁️9</span> SKYLINE RUSH <span class="tag">Cloud9 Booth Game</span></div>
+    <div class="hud">
+      <div class="stat">SCORE <strong id="score">0</strong></div>
+      <div class="stat">COMBO <strong id="combo">×1</strong></div>
+      <div class="stat">TIME <strong id="time">60</strong></div>
+      <div class="stat">LIVES <strong id="lives">♥♥♥</strong></div>
+      <button id="muteBtn" type="button" title="Toggle sound">🔊</button>
+      <button id="pauseBtn" type="button" title="Pause (P)">⏸</button>
+    </div>
+  </header>
+
+  <main>
+    <canvas id="game" width="960" height="600" aria-label="Skyline Rush game area"></canvas>
+
+    <!-- Attract / menu overlay -->
+    <div id="menu" class="overlay">
+      <h1>SKYLINE RUSH</h1>
+      <p class="subtitle">A 60-second sky-courier dash for the Cloud9 booth</p>
+      <p class="how">Fly with <b>← → ↑ ↓</b> / <b>WASD</b>, or drag on touch.<br>
+      Grab <span class="orb">●</span> sky orbs to score &amp; build your combo.<br>
+      Dodge <span class="storm">☁</span> storm clouds and <span class="bird">🐦</span> sky gulls — 3 hits and you're grounded.<br>
+      Golden orbs are worth 5×. Chain pickups without a hit to raise your combo up to ×8.</p>
+      <button id="startBtn" class="big" type="button">▶ START GAME</button>
+      <p class="hint">Booth mode: the game resets to this screen after 20 s of inactivity.</p>
+      <div id="leaderboard" class="board"></div>
+    </div>
+
+    <!-- Game over overlay -->
+    <div id="gameover" class="overlay hidden">
+      <h1>TIME'S UP!</h1>
+      <p class="final">Final score: <strong id="finalScore">0</strong></p>
+      <p id="bestLine" class="best"></p>
+      <p id="rankLine" class="rank"></p>
+      <label class="nameRow">Your callsign:
+        <input id="nameInput" maxlength="12" placeholder="e.g. ACE" autocomplete="off">
+      </label>
+      <button id="saveBtn" class="big" type="button">SAVE SCORE</button>
+      <button id="againBtn" type="button">PLAY AGAIN</button>
+      <button id="menuBtn" type="button">BACK TO MENU</button>
+    </div>
+
+    <!-- Pause overlay -->
+    <div id="paused" class="overlay hidden">
+      <h1>PAUSED</h1>
+      <p>Take a breath — the skyline will wait.</p>
+      <button id="resumeBtn" class="big" type="button">RESUME</button>
+    </div>
+  </main>
+
+  <footer>
+    <span>Category 3 — Event Mini Game · Cloud9 x JetBrains: Sky's The Limit Hackathon 2026</span>
+    <span>Built with JetBrains WebStorm · Original art, music &amp; code — no third-party assets</span>
+  </footer>
+</div>
+<script src="js/logic.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
