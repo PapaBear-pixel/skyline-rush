@@ -17,9 +17,10 @@ Hackathon page: https://cloud9.devpost.com/
 
 ## Still needs Peter (cannot be done by an agent)
 
-- [ ] **Register on Devpost** — click "Join Hackathon" at https://cloud9.devpost.com/ (free Devpost account). This also triggers the free JetBrains All Products Pack + AI Ultimate codes by email (within 5 business days).
-- [ ] **Push this folder to a public GitHub repo** (e.g. `PapaBear-pixel/skyline-rush`) — Devpost requires a public repo URL with the licence visible. Do NOT push yet without Peter's go-ahead.
-- [ ] **Record a demo video (max 3 minutes) and upload it as public on YouTube** — screen-record one full round: menu → play → game over → leaderboard. No copyrighted music (the game has its own synthesized sounds).
+- [x] **Registered on Devpost** (11 Dec 2026, solo) — JetBrains All Products Pack + AI Ultimate codes received by email the same day.
+- [x] **Public GitHub repo** — https://github.com/PapaBear-pixel/skyline-rush (MIT licence visible); fresh-clone check passed 11 Dec (10/10 tests).
+- [x] **Demo video recorded** — `video/skyline-rush-demo.mp4`, 1 min 34 s, 1280×720, one full real round (score 3,060): menu → play → combo ×8 → golden orb → life lost → pause → game over → leaderboard. No copyrighted music, no voiceover, burned-in captions.
+- [ ] **Upload the demo video to YouTube as Public** — blocked pending Peter's one-time channel verification (no personal channel yet); Devpost requires a public YouTube URL.
 - [ ] **Submit on Devpost before 12 Jan 2027 20:00 WAT** — fields needed: repo URL, demo link (repo or deployed page), text description (features + JetBrains tools used — draft in README), methodology write-up (`METHODOLOGY.md`), demo video URL, category = **Category 3 (Event Mini Game)**, bonus-prize link = `AI_SHOWCASE.md` in the repo.
 - [ ] Optional: deploy the static files somewhere public (GitHub Pages is free and takes 2 minutes from the repo) so judges get a one-click demo link.
 
